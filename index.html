@@ -570,7 +570,7 @@
            <div class="hero-rule"></div>
            <p>Beautiful arrangements for gifts and meaningful items — presented the way they were meant to be.</p>
            <button class="btn" onclick="scrollToCollections()">Explore Collections</button>
-           <div style="margin-top:16px;"><button class="btn btn-outline" onclick="showPage('corporate')">Corporate Gifting</button></div>
+           <div style="margin-top:16px;"><button class="btn btn-outline" onclick="scrollToCorporate()">Corporate Gifting</button></div>
        </div>
    </div>
 
@@ -642,7 +642,7 @@
        </div>
    </section>
 
-   <div class="corporate-section">
+   <div class="corporate-section" id="corporate-anchor">
        <div class="corporate-text">
            <p class="tag-label">For Businesses</p>
            <h2 class="section-title">Corporate<br>Gifts</h2>
@@ -1377,6 +1377,10 @@
 
    function scrollToCollections() {
        document.getElementById('collections-anchor').scrollIntoView({ behavior: 'smooth' });
+   }
+
+   function scrollToCorporate() {
+       document.getElementById('corporate-anchor').scrollIntoView({ behavior: 'smooth' });
    }
 
    function addGift(containerId) {
